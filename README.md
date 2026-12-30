@@ -2,7 +2,7 @@
 
 **Every call counts.**
 
-CallXpense (formerly APImeter) is a free, lightweight Windows desktop utility that keeps your OpenAI API spending and request activity visible while you work.
+CallXpense (formerly APImeter) is a free, lightweight Windows desktop utility for developers and AI builders that keeps OpenAI API spending and request activity visible while you work.
 
 Monitor provider-reported costs and usage without modifying your application's code or relying on token-price estimates. Spot unexpected request activity and spending changes, then investigate them in your own application.
 
